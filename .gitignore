@@ -1,0 +1,31 @@
+# Swift
+build/
+DerivedData/
+*.swp
+*.swo
+*~
+.DS_Store
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Xcode
+.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+project.xcworkspace/
+
+# Swift Package Manager
+.build/
+Package.resolved
+
+# Pods (CocoaPods)
+Pods/
+*.xcworkspace
+
+# Carthage
+Carthage/
+Build/
+
+# SwiftLint
+.swiftlint.yml
